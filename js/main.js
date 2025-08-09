@@ -41,8 +41,27 @@ function initNavigation() {
      // Toggle mobile navigation
      function toggleMobileNav() {
           const isExpanded = mobileNavToggle.getAttribute('aria-expanded') === 'true';
+          const closeIcon = document.querySelector('.mobile-nav-toggle .close-icon');
+          const menuIcon = document.querySelector('.mobile-nav-toggle .menu-icon');
+
+          // Toggle aria-expanded and data-visible
           mobileNavToggle.setAttribute('aria-expanded', !isExpanded);
-          primaryNav.setAttribute('data-visible', !isExpanded);
+          primaryNav.setAttribute('data-visible', !isExpanded ? 'true' : 'false');
+
+          // Force toggle icons with !important equivalent
+          if (closeIcon && menuIcon) {
+               if (!isExpanded) {
+                    // Opening menu - hide menu icon, show close icon
+                    menuIcon.style.cssText = 'display: none !important';
+                    closeIcon.style.cssText = 'display: flex !important; position: absolute; z-index: 9999; top: 50%; left: 50%; transform: translate(-50%, -50%);';
+               } else {
+                    // Closing menu - show menu icon, hide close icon
+                    menuIcon.style.cssText = 'display: block !important';
+                    closeIcon.style.cssText = 'display: none !important';
+               }
+          }
+
+          // Toggle overlay and body scroll
           overlay.classList.toggle('visible', !isExpanded);
           document.body.style.overflow = !isExpanded ? 'hidden' : '';
 

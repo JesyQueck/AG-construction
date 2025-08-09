@@ -456,8 +456,7 @@ img {
     transition: var(--transition);
 }
 
-/* Mobile Navigation Toggle */
-.mobile-nav-toggle {
+/* .mobile-nav-toggle {
     display: none;
     background: none;
     border: none;
@@ -481,7 +480,7 @@ img {
     font-size: 1.5rem;
     color: var(--accent);
     z-index: 1001;
-}
+}  */
 
 /* Mobile Navigation Icons */
 .mobile-nav-toggle .menu-icon {
@@ -503,10 +502,9 @@ img {
 }
 
 .mobile-nav-toggle[aria-expanded="true"] .close-icon {
-    display: block !important;
+    display: flex !important;
 }
 
-/* Hover effect */
 .mobile-nav-toggle:hover .menu-icon {
     color: var(--accent)!important;
 }
@@ -3235,4 +3233,20 @@ textarea.form-control {
     padding: 1rem;
     font-size: 1.1rem;
     margin-top: 1rem;
+}
+
+/* Close button styles */
+.mobile-nav-toggle .close-icon {
+    display: none;
+    font-size: 1.75rem;
+    color: var(--accent);
+}
+
+/* Show close icon when menu is expanded */
+.mobile-nav-toggle[aria-expanded="true"] .menu-icon {
+    display: none;
+}
+
+.mobile-nav-toggle[aria-expanded="true"] .close-icon {
+    display: block;
 }
