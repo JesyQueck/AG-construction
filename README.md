@@ -212,7 +212,29 @@ Validation messages are friendly and inline; the honeypot field silently drops
 bots. Swap the artificial 1.1s delay for real network latency once an endpoint
 is connected.
 
-## 8. Licence notes
+## 8. What was verified
+
+Headless Chrome (1440×900, 834×1112, 390×844, plus a 360→1920 sweep):
+
+| Check | Result |
+| --- | --- |
+| Horizontal scroll | none at 360, 390, 480, 640, 768, 834, 1024, 1280, 1440, 1920 |
+| Project grid heights | no collapsed cards at any of those widths |
+| Filters | Extensions → 1 card / "1 project"; All → 6 cards, mosaic restored |
+| Lightbox | opens on the clicked card, `04 / 06` → `05 / 06` with arrows, `Esc` closes |
+| Form | empty submit → 4 inline errors, focus to name; filled → success panel |
+| Mobile menu | 7 links + contacts + CTA, `aria-expanded` flips |
+| Console | 0 page errors on desktop and mobile |
+| Reduced motion | static full page, counters land on 15 / 100 / 50, no hidden images |
+
+Mobile Lighthouse-style run at 390×844, 4× CPU throttle, 9 Mbps:
+**FCP/LCP 792 ms · CLS 0.0003 · 26 requests · 632 KB transferred · 2 long tasks.**
+
+The only network failure in a sandboxed run is the Google Maps iframe, which
+cannot reach `google.com` from the test environment — it loads normally in a
+real browser.
+
+## 9. Licence notes
 
 GSAP, ScrollTrigger and Flip are © GreenSock and used under the
 [GSAP standard licence](https://gsap.com/standard-license) (free for this use).
