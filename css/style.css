@@ -897,6 +897,18 @@ html.is-loading body { overflow: hidden; }
     background: rgba(20, 22, 26, 0.6);
     border-color: rgba(217, 183, 126, 0.45);
   }
+  /* When the menu is open the burger sits on the DARK fullscreen overlay, not
+     on the page behind it — so it must always be light, even if the header
+     still carries .on-light from a cream section. (0,3,0) beats the
+     `.header.on-light:not(.is-stuck) .burger` rule that would otherwise
+     render a near-black X on near-black background. */
+  .header.is-menu-open .burger,
+  .header.is-menu-open.on-light .burger,
+  .header.is-menu-open.on-light:not(.is-stuck) .burger {
+    color: var(--text-on-dark);
+    background: rgba(20, 22, 26, 0.72);
+    border-color: rgba(217, 183, 126, 0.5);
+  }
 }
 .header.on-light .brand__logo {
   /* the brass logo reads poorly on bone — deepen it slightly */
@@ -928,6 +940,11 @@ html.is-loading body { overflow: hidden; }
   backdrop-filter: none;
   border-bottom-color: transparent;
   transform: none;
+  /* The header is its own stacking context, so .burger's z-index really only
+     orders it *inside* the header. Without lifting the header itself, the
+     fullscreen menu (z 240) paints over the burger (header z 200) and the
+     close "X" becomes invisible and untappable — locking you in the menu. */
+  z-index: calc(var(--z-menu) + 4);
 }
 
 .brand {
