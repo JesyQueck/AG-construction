@@ -1,0 +1,14 @@
+{
+  "name": "AG Construction & Refurbishment Ltd",
+  "short_name": "AG Construction",
+  "description": "Full refurbishment, extensions, loft conversions and fitted bathrooms & kitchens across the UK.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E0F11",
+  "theme_color": "#0E0F11",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "maskable" }
+  ]
+}

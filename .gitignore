@@ -1,1 +1,12 @@
-/p.txt
+# Local QA harness (not part of the site)
+.arena/
+/tmp/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp

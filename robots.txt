@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# No indexing of build tooling or dependency source
+Disallow: /scripts/
+Disallow: /vendor/
+Disallow: /js/
+
+Sitemap: https://ag-construction-sepia.vercel.app/sitemap.xml
