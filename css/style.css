@@ -897,6 +897,18 @@ html.is-loading body { overflow: hidden; }
     background: rgba(20, 22, 26, 0.6);
     border-color: rgba(217, 183, 126, 0.45);
   }
+  /* When the menu is open the burger sits on the DARK fullscreen overlay, not
+     on the page behind it — so it must always be light, even if the header
+     still carries .on-light from a cream section. (0,3,0) beats the
+     `.header.on-light:not(.is-stuck) .burger` rule that would otherwise
+     render a near-black X on near-black background. */
+  .header.is-menu-open .burger,
+  .header.is-menu-open.on-light .burger,
+  .header.is-menu-open.on-light:not(.is-stuck) .burger {
+    color: var(--text-on-dark);
+    background: rgba(20, 22, 26, 0.72);
+    border-color: rgba(217, 183, 126, 0.5);
+  }
 }
 .header.on-light .brand__logo {
   /* the brass logo reads poorly on bone — deepen it slightly */
@@ -928,6 +940,13 @@ html.is-loading body { overflow: hidden; }
   backdrop-filter: none;
   border-bottom-color: transparent;
   transform: none;
+  /* The fullscreen menu owns its own brand + close bar, so the page header
+     steps aside while it is open. Leaving the header up drew its burger as a
+     second ring on top of the overlay's close button, which read as a broken
+     control. visibility:hidden also drops the header out of the tab order. */
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .brand {
@@ -1021,6 +1040,50 @@ html.is-loading body { overflow: hidden; }
 .burger[aria-expanded="true"] .burger__box span:nth-child(3) { top: 50%; transform: rotate(-45deg); }
 
 /* Fullscreen mobile menu */
+/* The overlay carries its own top bar (brand + close). It deliberately does
+   NOT depend on the page header: if the visitor opens the menu while the
+   header is scrolled out of view or hidden, the close control must still be
+   on screen. */
+.mobile-menu__bar {
+  /* pinned so the close control never scrolls out of reach on short screens */
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  flex: none;
+  background: var(--ink);
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid rgba(245, 242, 236, 0.09);
+}
+.mobile-menu__logo {
+  height: 30px;
+  width: auto;
+  filter: brightness(1.04) contrast(1.1);
+}
+.mobile-menu__close {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-right: -8px;
+  border: 1px solid rgba(217, 183, 126, 0.45);
+  border-radius: 50%;
+  background: rgba(20, 22, 26, 0.72);
+  color: var(--text-on-dark);
+  transition: background-color 0.3s var(--ease-out), border-color 0.3s var(--ease-out),
+              transform 0.3s var(--ease-out);
+}
+.mobile-menu__close:hover,
+.mobile-menu__close:focus-visible {
+  background: rgba(217, 183, 126, 0.16);
+  border-color: var(--brass-200);
+}
+.mobile-menu__close:active { transform: scale(0.94); }
+.mobile-menu__close svg { width: 20px; height: 20px; }
+
 .mobile-menu {
   position: fixed;
   inset: 0;
@@ -1029,7 +1092,12 @@ html.is-loading body { overflow: hidden; }
   color: var(--text-on-dark);
   display: flex;
   flex-direction: column;
-  padding: calc(var(--header-h) + 24px) var(--gutter) 40px;
+  padding: 0 var(--gutter) 40px;
+  /* On short screens the seven links + contact block + CTA overflow the
+     viewport. The overlay must scroll instead of clipping the bottom away. */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   visibility: hidden;
   opacity: 0;
   clip-path: inset(0 0 100% 0);

@@ -111,7 +111,10 @@ export function trapFocus(container, { initialFocus } = {}) {
   };
 
   container.addEventListener('keydown', keydown);
-  (initialFocus || container).focus({ preventScroll: true });
+  // Move focus to the requested element BEFORE the trap computes the cycle,
+  // so the first Tab lands on the control after it rather than skipping it.
+  if (initialFocus && initialFocus !== container) initialFocus.focus({ preventScroll: true });
+  else container.focus({ preventScroll: true });
 
   return () => {
     container.removeEventListener('keydown', keydown);
