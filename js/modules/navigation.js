@@ -15,6 +15,7 @@ export function initNavigation({ lenis } = {}) {
   const menu = $('#mobileMenu');
   const navLinks = $$('.nav__link');
   const menuLinks = $$('.mobile-menu__link');
+  const menuClose = $('#menuClose');
   const isDesktop = () => window.matchMedia('(min-width: 1025px)').matches;
 
   /* ---------- sticky behaviour ------------------------------------------- */
@@ -128,7 +129,7 @@ export function initNavigation({ lenis } = {}) {
       });
     }
 
-    releaseFocus = trapFocus(menu, { initialFocus: menu });
+    releaseFocus = trapFocus(menu, { initialFocus: menuClose || menu });
   };
 
   const closeMenu = ({ restoreFocus = true } = {}) => {
@@ -138,6 +139,9 @@ export function initNavigation({ lenis } = {}) {
     burger.setAttribute('aria-label', 'Open menu');
     menu.classList.remove('is-open');
     header?.classList.remove('is-menu-open');
+    // Opening may have happened while the header was hidden from a downward
+    // scroll. Reveal it on close so the menu button is visibly there again.
+    header?.classList.remove('is-hidden');
     document.body.classList.remove('is-locked');
     lenis?.start();
     releaseFocus?.();
@@ -146,6 +150,15 @@ export function initNavigation({ lenis } = {}) {
   };
 
   burger?.addEventListener('click', () => (menuOpen ? closeMenu() : openMenu()));
+
+  // The overlay has its own close button so the header's visibility can never
+  // strand a visitor inside the menu.
+  menuClose?.addEventListener('click', () => closeMenu());
+
+  // Tapping the empty area below the menu content also dismisses it.
+  menu?.addEventListener('click', (e) => {
+    if (e.target === menu) closeMenu({ restoreFocus: false });
+  });
 
   menuLinks.forEach((link) => {
     link.addEventListener('click', () => {
