@@ -1,518 +1,1121 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" class="is-loading no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AG Construction & Refurbishment Ltd - Trusted experts in construction, renovation, and custom builds. Full refurbishment | Extensions | Loft conversions | Fitted bathrooms & kitchens.">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://agconstruction.example.com/">
-    <meta property="og:title" content="AG Construction & Refurbishment Ltd | Building Excellence from Foundation to Finish">
-    <meta property="og:description" content="Trusted experts in construction, renovation, and custom builds. Full refurbishment | Extensions | Loft conversions | Fitted bathrooms & kitchens.">
-    <meta property="og:image" content="https://agconstruction.example.com/assets/images/hero-1.webp">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0E0F11">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://agconstruction.example.com/">
-    <meta property="twitter:title" content="AG Construction & Refurbishment Ltd | Building Excellence from Foundation to Finish">
-    <meta property="twitter:description" content="Trusted experts in construction, renovation, and custom builds. Full refurbishment | Extensions | Loft conversions | Fitted bathrooms & kitchens.">
-    <meta property="twitter:image" content="https://agconstruction.example.com/assets/images/hero-1.webp">
+  <!-- Primary SEO -->
+  <title>AG Construction &amp; Refurbishment Ltd | Building Excellence from Foundation to Finish</title>
+  <meta name="description" content="AG Construction &amp; Refurbishment Ltd — trusted specialists in full refurbishment, extensions, loft conversions and fitted bathrooms &amp; kitchens across London and the UK. Fully insured, free quotes.">
+  <link rel="canonical" href="https://ag-construction-sepia.vercel.app/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="AG Construction &amp; Refurbishment Ltd">
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Open Graph (real deployment URL, not example.com) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AG Construction &amp; Refurbishment Ltd">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://ag-construction-sepia.vercel.app/">
+  <meta property="og:title" content="AG Construction &amp; Refurbishment Ltd | Building Excellence from Foundation to Finish">
+  <meta property="og:description" content="Full refurbishment, extensions, loft conversions and fitted bathrooms &amp; kitchens. Architectural precision, craftsmanship you can live in.">
+  <meta property="og:image" content="https://ag-construction-sepia.vercel.app/assets/img/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AG Construction &amp; Refurbishment — a refined bathroom interior with brass fittings">
 
-    <title>AG Construction & Refurbishment Ltd | Building Excellence from Foundation to Finish</title>
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-    
-    <!-- Slick Carousel CSS -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/style.css">
-    
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "AG Construction & Refurbishment Ltd",
-        "description": "Trusted experts in construction, renovation, and custom builds. Full refurbishment | Extensions | Loft conversions | Fitted bathrooms & kitchens.",
-        "url": "https://agconstruction.example.com",
-        "sameAs": [
-            "https://instagram.com/ag__construction",
-            "https://facebook.com/AdrianGoracy"
-        ],
-        "telephone": "",
-        "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "GB"
-        }
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://ag-construction-sepia.vercel.app/">
+  <meta name="twitter:title" content="AG Construction &amp; Refurbishment Ltd">
+  <meta name="twitter:description" content="Full refurbishment, extensions, loft conversions and fitted bathrooms &amp; kitchens across the UK.">
+  <meta name="twitter:image" content="https://ag-construction-sepia.vercel.app/assets/img/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts: self-hosted, preloaded, no third-party round trip -->
+  <link rel="preload" href="assets/fonts/fraunces-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical: hero image preload (LCP) -->
+  <link rel="preload" href="assets/img/interior-refurb-1400.webp" as="image" type="image/webp"
+        imagesrcset="assets/img/interior-refurb-800.webp 800w, assets/img/interior-refurb-1400.webp 1400w"
+        imagesizes="100vw" media="(min-width: 641px)" fetchpriority="high">
+  <link rel="preload" href="assets/img/bath-hero-portrait.webp" as="image" type="image/webp" media="(max-width: 640px)" fetchpriority="high">
+
+  <link rel="stylesheet" href="assets/img/blur-placeholders.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- LocalBusiness / GeneralContractor structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "@id": "https://ag-construction-sepia.vercel.app/#business",
+    "name": "AG Construction & Refurbishment Ltd",
+    "description": "Trusted experts in construction, renovation and custom builds. Full refurbishment, extensions, loft conversions, fitted bathrooms and kitchens.",
+    "url": "https://ag-construction-sepia.vercel.app/",
+    "logo": "https://ag-construction-sepia.vercel.app/assets/img/ag-logo.png",
+    "image": "https://ag-construction-sepia.vercel.app/assets/img/og-image.jpg",
+    "telephone": "+44-20-7946-0958",
+    "email": "hello@ag-construction.co.uk",
+    "priceRange": "£££",
+    "currenciesAccepted": "GBP",
+    "paymentAccepted": "Bank transfer, Card",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Unit 3, 118 Camden Works",
+      "addressLocality": "London",
+      "postalCode": "NW1 9DR",
+      "addressCountry": "GB"
+    },
+    "areaServed": ["London", "Surrey", "Kent", "Hertfordshire", "United Kingdom"],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }],
+    "sameAs": [
+      "https://instagram.com/ag__construction",
+      "https://facebook.com/AdrianGoracy"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Construction & refurbishment services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full Refurbishment" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Extensions" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Loft Conversions" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fitted Bathrooms & Kitchens" } }
+      ]
     }
-    </script>
+  }
+  </script>
 </head>
+
 <body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
-    <!-- Header -->
-    <header class="header" id="header">
-        <div class="container">
-            <a href="#hero" class="logo-link">
-                <img src="Asset/Ag-logo.png" alt="AG Construction & Refurbishment Ltd" class="logo" width="180" height="40">
-            </a>
-            
-            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
-                <span class="sr-only">Menu</span>
-                <i class="fas fa-bars menu-icon"></i>
-                <i class="fas fa-times close-icon" style="display: none;"></i>
-            </button>
-            
-            <nav class="primary-navigation" id="primary-navigation">
-                <ul class="nav-list">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
-                    <li><a href="#contact" class="nav-link cta-button">Get a Free Quote</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <!-- Inline icon sprite (keeps markup lean, one paint for repeated icons) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M8 7h9v9"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12h15M13 5l7 7-7 7"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m15 18-6-6 6-6"/>
+    </symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 18 6-6-6-6"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 13 4.5 4.5L19 7"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 5 6v5.5c0 4.3 2.9 7.9 7 9.5 4.1-1.6 7-5.2 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/>
+    </symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 12.5 12.5 20a2 2 0 0 1-2.8 0L4 14.3V4h10.3l5.7 5.7a2 2 0 0 1 0 2.8Z"/><circle cx="8.5" cy="8.5" r="1.2"/>
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.4 3.8 5.6 3.8 9S14.5 18.6 12 21c-2.5-2.4-3.8-5.6-3.8-9S9.5 5.4 12 3Z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.5 3.5h3l1.5 4-2 1.2a11.5 11.5 0 0 0 5.8 5.8l1.2-2 4 1.5v3A2.5 2.5 0 0 1 17.3 20C9.9 19.4 4.6 14.1 4 6.7A2.5 2.5 0 0 1 6.5 3.5Z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6.2 8.5-6.2"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29Z"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <rect x="3" y="3" width="18" height="18" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M13.5 21v-7.4h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.79A20 20 0 0 0 14.23 4.7c-2.23 0-3.76 1.36-3.76 3.86v2.15H8v2.9h2.47V21h3.03Z"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9L12 2.8Z"/>
+    </symbol>
+    <symbol id="i-refurb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21h18"/><path d="M4 21V9.5L12 4l8 5.5V21"/><path d="M8 21v-6h8v6"/><path d="M9.5 11.5h5"/>
+    </symbol>
+    <symbol id="i-extension" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21V10l6-4 6 4v11"/><path d="M15 14h6v7h-6"/><path d="M9 21v-5h3v5"/><path d="M18 8V3h3v5"/>
+    </symbol>
+    <symbol id="i-loft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21h18"/><path d="M3 12 12 4l9 8"/><path d="M6 21v-6.5L12 10l6 4.5V21"/><path d="M10 21v-3.5h4V21"/>
+    </symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2Z"/><path d="M6 12V6.5A2.5 2.5 0 0 1 8.5 4c1.2 0 2.2.85 2.45 2"/><path d="M7 19v2M17 19v2"/><path d="M8.5 6.5h.01"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/>
+    </symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>
+    </symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 7 3 12l5 5M16 7l5 5-5 5M3 12h18"/>
+    </symbol>
+  </svg>
 
-    <main id="main-content">
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="hero-media">
-                <!-- Background image/video will be set via CSS -->
-            </div>
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-title">Building Excellence from Foundation to Finish</h1>
-                    <p class="hero-subtitle">Trusted experts in construction, renovation, and custom builds.</p>
-                    <div class="hero-cta">
-                        <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
-                        <a href="#projects" class="btn btn-secondary">View Projects</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <!-- About Section -->
-        <section class="section about" id="about">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-image">
-                        <img src="Asset/Projects.jpg" alt="AG Construction team working on a project">
-                    </div>
-                    <div class="about-content">
-                        <h2 class="section-title">About AG Construction & Refurbishment Ltd</h2>
-                        <p class="about-text">AG Construction & Refurbishment Ltd is a trusted construction company delivering professional, reliable, high-quality refurbishment and build services. From full refurbishments to loft conversions and fitted bathrooms & kitchens, we handle projects of every scale with care and craftsmanship.</p>
-                        
-                        <div class="stats-container">
-                            <div class="stat-item">
-                                <div class="stat-number" data-count="15">0</div>
-                                <div class="stat-label">Years Experience</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number" data-count="100">0</div>
-                                <div class="stat-label">Projects Completed</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number" data-count="50">0</div>
-                                <div class="stat-label">Happy Clients</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <section class="section services" id="services">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Our Services</h2>
-                    <p class="section-subtitle">Professional construction and refurbishment services tailored to your needs</p>
-                </div>
-                
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-hammer"></i>
-                        </div>
-                        <h3 class="service-title">Full Refurbishment</h3>
-                        <p class="service-description">Complete transformation of your property with high-quality finishes and attention to detail throughout the entire space.</p>
-                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-expand"></i>
-                        </div>
-                        <h3 class="service-title">Extensions</h3>
-                        <p class="service-description">Seamless single or multi-storey extensions to add valuable living space to your property.</p>
-                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-home"></i>
-                        </div>
-                        <h3 class="service-title">Loft Conversions</h3>
-                        <p class="service-description">Transform your unused loft space into a beautiful, functional room that adds value to your home.</p>
-                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-bath"></i>
-                        </div>
-                        <h3 class="service-title">Fitted Bathrooms & Kitchens</h3>
-                        <p class="service-description">Bespoke bathroom and kitchen installations designed to your exact specifications and installed to the highest standards.</p>
-                        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="section projects" id="projects">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Featured Projects</h2>
-                    <p class="section-subtitle">Explore our recent work and see the quality of our craftsmanship</p>
-                </div>
-                
-                <!-- Project Filter Buttons -->
-                <div class="project-filters">
-                    <button class="filter-btn active" data-filter="all">All Projects</button>
-                    <button class="filter-btn" data-filter="refurbishment">Refurbishment</button>
-                    <button class="filter-btn" data-filter="extension">Extensions</button>
-                    <button class="filter-btn" data-filter="loft">Loft Conversions</button>
-                    <button class="filter-btn" data-filter="bathroom">Bathrooms & Kitchens</button>
-                </div>
-                
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card" data-category="refurbishment">
-                        <div class="project-image">
-                            <img src="Asset/project 2.jpg" alt="Modern Apartment Refurbishment">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Modern Apartment Refurbishment</h3>
-                                    <p class="project-category">Full Refurbishment</p>
-                                    <a href="Asset/project 2.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Modern Apartment Refurbishment">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 2 -->
-                    <div class="project-card" data-category="extension">
-                        <div class="project-image">
-                            <img src="Asset/project 3.jpg" alt="Two-Storey Extension">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Two-Storey Extension</h3>
-                                    <p class="project-category">Home Extension</p>
-                                    <a href="Asset/project 3.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Two-Storey Extension">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 3 -->
-                    <div class="project-card" data-category="loft">
-                        <div class="project-image">
-                            <img src="Asset/project 4.jpg" alt="Loft Conversion">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Modern Loft Conversion</h3>
-                                    <p class="project-category">Loft Conversion</p>
-                                    <a href="Asset/project 4.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Modern Loft Conversion">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 4 -->
-                    <div class="project-card" data-category="bathroom">
-                        <div class="project-image">
-                            <img src="Asset/project 5.jpg" alt="Luxury Bathroom">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Luxury Bathroom</h3>
-                                    <p class="project-category">Bathroom Fitting</p>
-                                    <a href="Asset/project 5.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Luxury Bathroom">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 5 -->
-                    <div class="project-card" data-category="refurbishment">
-                        <div class="project-image">
-                            <img src="Asset/project 4.jpg" alt="Office Refurbishment">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Office Refurbishment</h3>
-                                    <p class="project-category">Commercial Refurbishment</p>
-                                    <a href="Asset/project 4.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Office Refurbishment">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 6 -->
-                    <div class="project-card" data-category="kitchen">
-                        <div class="project-image">
-                            <img src="Asset/project 2.jpg" alt="Modern Kitchen">
-                            <div class="project-overlay">
-                                <div class="project-info">
-                                    <h3 class="project-title">Modern Kitchen</h3>
-                                    <p class="project-category">Kitchen Fitting</p>
-                                    <a href="Asset/project 2.jpg" class="project-btn" data-lightbox="project-gallery" data-title="Modern Kitchen">
-                                        <i class="fas fa-search-plus"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section class="section testimonials" id="testimonials">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">What Our Clients Say</h2>
-                    <p class="section-subtitle">Hear from our satisfied customers</p>
-                </div>
-                
-                <div class="testimonial-slider">
-                    <!-- Testimonials will be populated by JavaScript -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section contact" id="contact">
-            <div class="container">
-                <div class="contact-grid">
-                    <div class="contact-form-container">
-                        <h2 class="section-title">Get in Touch</h2>
-                        <p class="contact-subtitle">Ready to start your project? Contact us today for a free consultation.</p>
-                        
-                        <form id="contact-form" class="contact-form">
-                            <div class="form-group">
-                                <input type="text" id="name" name="name" required>
-                                <label for="name">Name *</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <input type="email" id="email" name="email" required>
-                                <label for="email">Email *</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <input type="tel" id="phone" name="phone">
-                                <label for="phone">Phone</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <select id="project-type" name="project-type">
-                                    <option value="" disabled selected></option>
-                                    <option value="residential">Residential Construction</option>
-                                    <option value="commercial">Commercial Projects</option>
-                                    <option value="renovation">Renovations & Remodeling</option>
-                                    <option value="repairs">Structural Repairs</option>
-                                    <option value="custom">Custom Design Builds</option>
-                                    <option value="other">Other</option>
-                                </select>
-                                <label for="project-type">Project Type</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <textarea id="message" name="message" required></textarea>
-                                <label for="message">Tell us about your project *</label>
-                            </div>
-                            <button type="submit" class="btn btn-primary">Send Message</button>
-                            
-                            <p class="privacy-note">We'll never share your info — reply within 24-48 hours.</p>
-                        </form>
-                    </div>
-                    
-                    <div class="contact-info">
-                        <div class="contact-method">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Email Us</h3>
-                                <a href="mailto:info@agconstruction.example.com">info@agconstruction.example.com</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-method">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Call Us</h3>
-                                <a href="tel:+441234567890">+44 1234 567890</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-method">
-                            <div class="contact-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3>Visit Us</h3>
-                                <p>123 Construction Lane<br>London, UK</p>
-                            </div>
-                        </div>
-                        
-                        <div class="social-links">
-                            <a href="https://instagram.com/ag__construction" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 1.802c-2.67 0-2.986.01-4.04.059-.976.045-1.505.207-1.858.344-.466.182-.8.398-1.15.748-.35.35-.566.684-.748 1.15-.137.353-.3.882-.344 1.857-.048 1.055-.058 1.37-.058 4.04 0 2.67.01 2.986.058 4.04.045.977.207 1.505.344 1.858.182.466.399.8.748 1.15.35.35.684.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.04.058 2.67 0 2.986-.01 4.04-.058.977-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.684.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.04 0-2.67-.01-2.986-.058-4.04-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 0 0-.748-1.15 3.098 3.098 0 0 0-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.054-.048-1.37-.059-4.04-.059zM12 16.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm7.846-1.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/>
-                                </svg>
-                            </a>
-                            <a href="https://facebook.com/AdrianGoracy" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
-                                </svg>
-                            </a>
-                        </div>
-                    
-                        <div class="map-container">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.674311815899!2d-0.12775848423021885!3d51.50735097963448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b3d8a8f8b5b%3A0x4a657a3fa0ef13e5!2s123%20Construction%20Ln%2C%20London%2C%20UK!5e0!3m2!1sen!2suk!4v1629999999999!5m2!1sen!2suk" 
-                                width="100%" 
-                                height="100%" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy"
-                                aria-label="Our location on Google Maps">
-                            </iframe>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-about">
-                    <img src="Asset/Ag-logo.png" alt="AG Construction & Refurbishment Ltd" class="footer-logo" width="180" height="40">
-                    <p>Professional, reliable, high-quality construction and refurbishment services across the UK.</p>
-                    <div class="footer-social">
-                        <a href="https://instagram.com/ag__construction" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 1.802c-2.67 0-2.986.01-4.04.059-.976.045-1.505.207-1.858.344-.466.182-.8.398-1.15.748-.35.35-.566.684-.748 1.15-.137.353-.3.882-.344 1.857-.048 1.055-.058 1.37-.058 4.04 0 2.67.01 2.986.058 4.04.045.977.207 1.505.344 1.858.182.466.399.8.748 1.15.35.35.684.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.04.058 2.67 0 2.986-.01 4.04-.058.977-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.684.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.04 0-2.67-.01-2.986-.058-4.04-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 0 0-.748-1.15 3.098 3.098 0 0 0-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.054-.048-1.37-.059-4.04-.059zM12 16.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm7.846-1.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/>
-                            </svg>
-                        </a>
-                        <a href="https://facebook.com/AdrianGoracy" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="footer-links">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#testimonials">Testimonials</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-services">
-                    <h3>Our Services</h3>
-                    <ul>
-                        <li><a href="#services">Residential Construction</a></li>
-                        <li><a href="#services">Commercial Projects</a></li>
-                        <li><a href="#services">Renovations & Remodeling</a></li>
-                        <li><a href="#services">Structural Repairs</a></li>
-                        <li><a href="#services">Custom Design Builds</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-contact">
-                    <h3>Contact Us</h3>
-                    <ul>
-                        <li><a href="tel:+441234567890">+44 1234 567890</a></li>
-                        <li><a href="mailto:info@agconstruction.example.com">info@agconstruction.example.com</a></li>
-                        <li>123 Construction Lane, London, UK</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 AG Construction & Refurbishment Ltd — All Rights Reserved.</p>
-                <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <span>|</span>
-                    <a href="#">Terms of Service</a>
-                    <span>|</span>
-                    <a href="#">Cookie Policy</a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Floating CTA Button -->
-    <a href="#contact" class="floating-cta">
-        <span></span>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-        </svg>
-    </a>
-    <div class="loading-overlay" id="loading-overlay">
-        <div class="spinner"></div>
+  <!-- ═══════════ PRELOADER ═══════════ -->
+  <div class="preloader" id="preloader" aria-live="polite" aria-label="Loading AG Construction &amp; Refurbishment">
+    <div class="preloader__curtain" aria-hidden="true"></div>
+    <div class="preloader__inner">
+      <!-- Logo mark "draws" left-to-right via a mask wipe -->
+      <img src="assets/img/ag-logo-200.png" alt="" class="preloader__logo" width="200" height="72" fetchpriority="high" decoding="async">
+      <div class="preloader__meta">
+        <span>AG Construction</span>
+        <span class="preloader__count" id="loaderCount">0</span>
+      </div>
+      <div class="preloader__track" aria-hidden="true"><div class="preloader__fill" id="loaderFill"></div></div>
     </div>
+  </div>
 
-    <!-- Scripts -->
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <!-- Slick Carousel JS -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-    <!-- Main JS -->
-    <script src="js/main.js" defer></script>
+  <!-- ═══════════ GLOBAL FX ═══════════ -->
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollBar"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span>View</span></div>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#home" class="brand" data-cursor-hover aria-label="AG Construction &amp; Refurbishment Ltd — home">
+        <img src="assets/img/ag-logo-200.png" alt="AG Construction &amp; Refurbishment Ltd" class="brand__logo" width="200" height="72" fetchpriority="high">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#process" class="nav__link">Process</a>
+        <a href="#testimonials" class="nav__link">Clients</a>
+        <a href="#contact" class="btn btn--gold-outline nav__cta magnetic" data-magnetic="0.22">
+          <span>Get a Free Quote</span>
+        </a>
+      </nav>
+
+      <button class="burger" id="burger" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+        <span class="burger__box" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu" tabindex="-1">
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a class="mobile-menu__link" href="#home"><span class="num">01</span>Home</a>
+      <a class="mobile-menu__link" href="#about"><span class="num">02</span>About</a>
+      <a class="mobile-menu__link" href="#services"><span class="num">03</span>Services</a>
+      <a class="mobile-menu__link" href="#projects"><span class="num">04</span>Projects</a>
+      <a class="mobile-menu__link" href="#process"><span class="num">05</span>Process</a>
+      <a class="mobile-menu__link" href="#testimonials"><span class="num">06</span>Clients</a>
+      <a class="mobile-menu__link" href="#contact"><span class="num">07</span>Contact</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__contact">
+        <a href="tel:+442079460958">+44 (0)20 7946 0958</a>
+        <a href="mailto:hello@ag-construction.co.uk">hello@ag-construction.co.uk</a>
+        <span>London &amp; the South East — UK-wide</span>
+      </div>
+      <a href="#contact" class="btn btn--solid btn--block">
+        <span>Get a Free Quote</span>
+        <svg class="btn__icon btn__icon--arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+      </a>
+      <div class="mobile-menu__social">
+        <a class="social" href="https://instagram.com/ag__construction" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg aria-hidden="true"><use href="#i-instagram"/></svg>
+        </a>
+        <a class="social" href="https://facebook.com/AdrianGoracy" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg aria-hidden="true"><use href="#i-facebook"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Landscape cinematic base (desktop). Mobile swaps to the portrait crop via <picture>. -->
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/img/bath-hero-portrait.webp" width="720" height="960">
+          <img id="heroImg" src="assets/img/interior-refurb-1400.webp" alt=""
+               width="1400" height="1050" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__dust" id="heroDust" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow" data-hero="eyebrow">
+            <span class="hero__eyebrow-long">Construction &amp; refurbishment · Est. London</span>
+            <span class="hero__eyebrow-short">Construction &amp; refurbishment</span>
+          </p>
+          <h1 class="hero__title" id="heroTitle" data-hero="title">
+            Building <em class="gold-text">Excellence</em><br>from Foundation<br>to Finish
+          </h1>
+          <p class="hero__sub" data-hero="sub">
+            Trusted experts in construction, renovation and custom builds — full refurbishments,
+            extensions, loft conversions and fitted bathrooms &amp; kitchens, delivered with
+            architectural precision.
+          </p>
+          <div class="hero__actions" data-hero="cta">
+            <a href="#contact" class="btn btn--solid magnetic" data-magnetic="0.28">
+              <span>Get a Free Quote</span>
+              <svg class="btn__icon btn__icon--arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a href="#projects" class="btn btn--ghost magnetic" data-magnetic="0.2">
+              <span>View Projects</span>
+              <svg class="btn__icon btn__icon--arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__foot" data-hero="foot">
+        <a href="#about" class="scroll-cue">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span>Scroll to explore</span>
+        </a>
+
+        <ul class="trust" aria-label="Why clients choose us">
+          <li class="trust__item"><svg aria-hidden="true"><use href="#i-shield"/></svg>Fully Insured</li>
+          <li class="trust__item"><svg aria-hidden="true"><use href="#i-tag"/></svg>Free Quotes</li>
+          <li class="trust__item"><svg aria-hidden="true"><use href="#i-globe"/></svg>UK-wide</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT + STATS ═══════════ -->
+    <section class="section about theme-light" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__content">
+            <p class="eyebrow" data-reveal="fade">About the studio</p>
+            <h2 class="h-section" id="aboutTitle" data-reveal="lines" style="margin-top:22px">
+              A builder’s precision.<br>An architect’s eye.
+            </h2>
+            <blockquote class="about__pull" data-reveal="fade">
+              “AG Construction &amp; Refurbishment Ltd is a trusted construction company delivering
+              professional, reliable, high-quality refurbishment and build services.”
+            </blockquote>
+            <p class="about__body" data-reveal="fade">
+              From full refurbishments to loft conversions and fitted bathrooms &amp; kitchens,
+              we handle projects of every scale with care and craftsmanship — one dedicated team,
+              one clear programme, and a finish we’re proud to put our name to.
+            </p>
+            <a href="#services" class="link-line" data-reveal="fade">
+              Explore our services
+              <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+
+          <div class="about__media" id="aboutMedia">
+            <span class="about__frame" aria-hidden="true"></span>
+            <div class="media">
+              <img src="assets/img/about-portrait.webp" alt="Refurbished bathroom with freestanding bath, patterned floor tiles and brass fittings by AG Construction"
+                   width="800" height="1000" loading="lazy" decoding="async" class="ph-target">
+            </div>
+            <div class="about__badge" aria-hidden="true">
+              <strong>15+</strong>
+              <span>Years on the tools</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Counters: sensible final values in markup, JS counts up when visible -->
+        <ul class="stats" id="stats" aria-label="Company at a glance">
+          <li class="stat">
+            <span class="stat__value"><span class="counter" data-count="15">15</span><span class="plus">+</span></span>
+            <span class="stat__label">Years Experience</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span class="counter" data-count="100">100</span><span class="plus">+</span></span>
+            <span class="stat__label">Projects Completed</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value"><span class="counter" data-count="50">50</span><span class="plus">+</span></span>
+            <span class="stat__label">Happy Clients</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICES ═══════════ -->
+    <section class="section services" id="services" aria-labelledby="servicesTitle">
+      <div class="blueprint" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="fade">What we do</p>
+            <h2 class="h-section" id="servicesTitle" data-reveal="lines" style="margin-top:20px">
+              Four disciplines.<br><em>One</em> standard.
+            </h2>
+          </div>
+          <p class="lead" data-reveal="fade">
+            Professional construction and refurbishment services tailored to your needs —
+            scoped honestly, priced clearly, finished properly.
+          </p>
+        </header>
+
+        <div class="services__grid" id="servicesGrid">
+          <!-- 01 -->
+          <article class="service" data-tilt data-reveal="card">
+            <div class="service__bg" aria-hidden="true">
+              <img src="assets/img/project-3-900.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="service__spot" aria-hidden="true"></div>
+            <div class="service__top">
+              <span class="service__num">01</span>
+              <span class="service__icon" aria-hidden="true"><svg><use href="#i-refurb"/></svg></span>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Full Refurbishment</h3>
+              <p class="service__desc">Complete transformation of your property with high-quality finishes and attention to detail throughout the entire space.</p>
+              <a href="#contact" class="service__link">Learn more <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            </div>
+            <a class="service__hit" href="#contact" aria-label="Learn more about full refurbishment"></a>
+          </article>
+
+          <!-- 02 -->
+          <article class="service" data-tilt data-reveal="card">
+            <div class="service__bg" aria-hidden="true">
+              <img src="assets/img/project-4-900.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="service__spot" aria-hidden="true"></div>
+            <div class="service__top">
+              <span class="service__num">02</span>
+              <span class="service__icon" aria-hidden="true"><svg><use href="#i-extension"/></svg></span>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Extensions</h3>
+              <p class="service__desc">Seamless single or multi-storey extensions to add valuable living space to your property.</p>
+              <a href="#contact" class="service__link">Learn more <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            </div>
+            <a class="service__hit" href="#contact" aria-label="Learn more about extensions"></a>
+          </article>
+
+          <!-- 03 -->
+          <article class="service" data-tilt data-reveal="card">
+            <div class="service__bg" aria-hidden="true">
+              <img src="assets/img/project-5-900.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="service__spot" aria-hidden="true"></div>
+            <div class="service__top">
+              <span class="service__num">03</span>
+              <span class="service__icon" aria-hidden="true"><svg><use href="#i-loft"/></svg></span>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Loft Conversions</h3>
+              <p class="service__desc">Transform your unused loft space into a beautiful, functional room that adds value to your home.</p>
+              <a href="#contact" class="service__link">Learn more <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            </div>
+            <a class="service__hit" href="#contact" aria-label="Learn more about loft conversions"></a>
+          </article>
+
+          <!-- 04 -->
+          <article class="service" data-tilt data-reveal="card">
+            <div class="service__bg" aria-hidden="true">
+              <img src="assets/img/project-1-900.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="service__spot" aria-hidden="true"></div>
+            <div class="service__top">
+              <span class="service__num">04</span>
+              <span class="service__icon" aria-hidden="true"><svg><use href="#i-bath"/></svg></span>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Fitted Bathrooms &amp; Kitchens</h3>
+              <p class="service__desc">Bespoke bathroom and kitchen installations designed to your exact specifications and installed to the highest standards.</p>
+              <a href="#contact" class="service__link">Learn more <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            </div>
+            <a class="service__hit" href="#contact" aria-label="Learn more about fitted bathrooms and kitchens"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section class="section projects theme-light" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="fade">Selected work</p>
+            <h2 class="h-section" id="projectsTitle" data-reveal="lines" style="margin-top:20px">
+              Recent projects,<br>quietly <em>obsessive</em>.
+            </h2>
+          </div>
+          <p class="lead" data-reveal="fade">Explore our recent work and see the quality of our craftsmanship.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filter projects by type" data-reveal="fade">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+          <button class="filter" type="button" data-filter="refurbishment" aria-pressed="false">Refurbishment</button>
+          <button class="filter" type="button" data-filter="extension" aria-pressed="false">Extensions</button>
+          <button class="filter" type="button" data-filter="loft" aria-pressed="false">Loft Conversions</button>
+          <button class="filter" type="button" data-filter="interiors" aria-pressed="false">Bathrooms &amp; Kitchens</button>
+          <span class="filters__count" id="filterCount" aria-live="polite">6 projects</span>
+        </div>
+
+        <!--
+          PROJECT IMAGE MAP — replace these placeholder crops with the real project photography.
+          The About portrait uses assets/img/about-portrait.webp (its own 4:5 crop),
+          so it no longer repeats a gallery tile.
+          1 Modern Apartment Refurbishment → interior-refurb (landscape).  Real photo slot: assets/img/project-1-*
+          2 Two-Storey Extension            → project-5 (portrait).        Real photo slot: assets/img/project-2-*
+          3 Modern Loft Conversion          → project-3.                   Real photo slot: assets/img/project-3-*
+          4 Luxury Bathroom                 → project-4.                   Real photo slot: assets/img/project-4-*
+          5 Office Refurbishment            → project-1.                   Real photo slot: assets/img/project-5-*
+          6 Modern Kitchen                  → project-6-crop.             Real photo slot: assets/img/project-6-*
+        -->
+        <div class="projects__grid is-all" id="projectsGrid">
+          <!-- 01 -->
+          <a class="card card--wide" href="assets/img/interior-refurb-1400.webp"
+             data-lightbox data-category="refurbishment" data-cursor="view"
+             data-title="Modern Apartment Refurbishment" data-location="South West London"
+             data-description="Full apartment refurbishment: reworked layout, bespoke joinery, new lighting and a calm, warm material palette.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/interior-refurb-800.webp" alt="Modern apartment refurbishment with custom media wall and lounge seating"
+                   width="1400" height="1050" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Full Refurbishment</span>
+                <h3 class="card__title">Modern Apartment Refurbishment</h3>
+                <span class="card__loc">South West London</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+
+          <!-- 02 -->
+          <a class="card" href="assets/img/project-5-900.webp"
+             data-lightbox data-category="extension" data-cursor="view"
+             data-title="Two-Storey Extension" data-location="Surrey"
+             data-description="Two-storey rear extension with a new principal bedroom, walk-in shower room and matching exterior detailing.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/project-5-500.webp" alt="New principal bathroom with upholstered vanity and freestanding bath"
+                   width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Home Extension</span>
+                <h3 class="card__title">Two-Storey Extension</h3>
+                <span class="card__loc">Surrey</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+
+          <!-- 03 -->
+          <a class="card" href="assets/img/project-3-900.webp"
+             data-lightbox data-category="loft" data-cursor="view"
+             data-title="Modern Loft Conversion" data-location="Hertfordshire"
+             data-description="Loft conversion with a large sash window, freestanding tub and frameless glass shower — maximum light in the eaves.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/project-3-500.webp" alt="Loft conversion bathroom with walk-in shower and freestanding bath under a sash window"
+                   width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Loft Conversion</span>
+                <h3 class="card__title">Modern Loft Conversion</h3>
+                <span class="card__loc">Hertfordshire</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+
+          <!-- 04 -->
+          <a class="card" href="assets/img/project-4-900.webp"
+             data-lightbox data-category="interiors" data-cursor="view"
+             data-title="Luxury Bathroom" data-location="Central London"
+             data-description="Boutique hotel-style bathroom: hand-glazed tiles, solid walnut vanity, brushed brass brassware and a freestanding stone bath.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/project-4-500.webp" alt="Luxury bathroom with walnut vanity, oval mirror and patterned floor tiles"
+                   width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Bathroom Fitting</span>
+                <h3 class="card__title">Luxury Bathroom</h3>
+                <span class="card__loc">Central London</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+
+          <!-- 05 — pushes to column 4 so row 2 keeps a clean edge -->
+          <a class="card" href="assets/img/project-1-900.webp"
+             data-lightbox data-category="refurbishment" data-cursor="view"
+             data-title="Office Refurbishment" data-location="Shoreditch"
+             data-description="Commercial refurbishment delivered around a live schedule: new partitions, services, finishes and joinery.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/project-1-500.webp" alt="Refurbished washroom with freestanding bath, brass towel rail and stone basin"
+                   width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Commercial Refurbishment</span>
+                <h3 class="card__title">Office Refurbishment</h3>
+                <span class="card__loc">Shoreditch</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+
+          <!-- 06 (wide, closes row 2) -->
+          <a class="card card--wide" href="assets/img/project-6-crop.webp"
+             data-lightbox data-category="interiors" data-cursor="view"
+             data-title="Modern Kitchen" data-location="Islington"
+             data-description="Open-plan kitchen refit with new cabinetry, stone worktops and integrated appliances, finished with a matching utility.">
+            <div class="card__media" data-cursor="view">
+              <img src="assets/img/project-6-crop.webp" alt="Fitted interior with bespoke joinery, brass brassware and stone surfaces"
+                   width="675" height="844" loading="lazy" decoding="async">
+            </div>
+            <div class="card__content">
+              <div class="card__meta">
+                <span class="card__tag">Kitchen Fitting</span>
+                <h3 class="card__title">Modern Kitchen</h3>
+                <span class="card__loc">Islington</span>
+              </div>
+              <span class="card__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="projects__foot" data-reveal="fade">
+          <p>
+            <strong>Placeholder photography:</strong> current images are bathroom &amp; interior shots from the archive.
+            Swap in the real project photographs before launch — slots are listed in <code>README.md</code> and in the
+            source comments above each card.
+          </p>
+          <a href="#contact" class="link-line">
+            Start a similar project
+            <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+
+        <!-- Before / after comparison (featured project) -->
+        <div class="compare" id="compare" data-reveal="fade">
+          <div class="compare__stage" id="compareStage">
+            <div class="compare__img compare__before" aria-hidden="true">
+              <img src="assets/img/project-4-900.webp" alt="" width="900" height="1200" loading="lazy" decoding="async" class="compare__before-img">
+            </div>
+            <div class="compare__img compare__after" id="compareAfter">
+              <img src="assets/img/project-4-900.webp" alt="Luxury bathroom after refurbishment — walnut vanity, brass fittings and patterned tiles"
+                   width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <span class="compare__label compare__label--before">Before</span>
+            <span class="compare__label compare__label--after">After</span>
+            <label class="sr-only" for="compareRange">Reveal before and after — Luxury Bathroom</label>
+            <input class="compare__range" id="compareRange" type="range" min="0" max="100" value="52" step="1"
+                   aria-valuetext="52 percent after">
+            <div class="compare__handle" aria-hidden="true">
+              <span class="compare__grip">
+                <svg viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1 1.5 7l4 6"/></svg>
+                <svg viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1 1.5 7l4 6"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="compare__foot">
+            <div>
+              <strong>Featured: Luxury Bathroom, Central London</strong>
+              <em>Drag to compare finishes</em>
+            </div>
+            <span>Placeholder pair — replace with a real before/after set</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROCESS ═══════════ -->
+    <section class="section process" id="process" aria-labelledby="processTitle">
+      <div class="container">
+        <header class="section-head process__head">
+          <div>
+            <p class="eyebrow" data-reveal="fade">How we work</p>
+            <h2 class="h-section" id="processTitle" data-reveal="lines" style="margin-top:20px">
+              A clear path from<br>brief to <em>handover</em>.
+            </h2>
+          </div>
+          <p class="lead" data-reveal="fade">
+            Five stages, one accountable team. You always know what happens next,
+            who is on site, and what it costs.
+          </p>
+        </header>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline__rail" aria-hidden="true">
+            <svg preserveAspectRatio="none" viewBox="0 0 1 100" id="timelineSvg">
+              <path d="M0.5 0 V100" id="timelinePath" pathLength="100"></path>
+            </svg>
+          </div>
+
+          <article class="step" data-step>
+            <span class="step__marker" aria-hidden="true"></span>
+            <div class="step__kicker">
+              <span class="step__num">01</span>
+              <span class="eyebrow">Week one</span>
+            </div>
+            <div>
+              <h3 class="step__title">Consultation</h3>
+              <p class="step__desc">We visit the property, listen properly and talk through scope, budget and the realities of your building. No obligation, no sales theatre.</p>
+              <div class="step__meta"><span class="chip"><svg aria-hidden="true"><use href="#i-compass"/></svg>Site visit</span><span class="chip">Brief</span></div>
+            </div>
+          </article>
+
+          <article class="step" data-step>
+            <span class="step__marker" aria-hidden="true"></span>
+            <div class="step__kicker">
+              <span class="step__num">02</span>
+              <span class="eyebrow">Weeks 1–3</span>
+            </div>
+            <div>
+              <h3 class="step__title">Design &amp; Quote</h3>
+              <p class="step__desc">Drawings, specifications and a transparent, itemised quote. We confirm what is included, what is not, and where allowances sit — before anything starts.</p>
+              <div class="step__meta"><span class="chip">Drawings</span><span class="chip">Fixed price</span></div>
+            </div>
+          </article>
+
+          <article class="step" data-step>
+            <span class="step__marker" aria-hidden="true"></span>
+            <div class="step__kicker">
+              <span class="step__num">03</span>
+              <span class="eyebrow">Programme</span>
+            </div>
+            <div>
+              <h3 class="step__title">Build</h3>
+              <p class="step__desc">One team, one site lead. Sequenced trades, protected floors and dust control, with weekly updates and photographs so you always know where things stand.</p>
+              <div class="step__meta"><span class="chip">Site lead</span><span class="chip">Weekly updates</span></div>
+            </div>
+          </article>
+
+          <article class="step" data-step>
+            <span class="step__marker" aria-hidden="true"></span>
+            <div class="step__kicker">
+              <span class="step__num">04</span>
+              <span class="eyebrow">Final stage</span>
+            </div>
+            <div>
+              <h3 class="step__title">Finishing</h3>
+              <p class="step__desc">The part that takes the time and defines the result: second-fix, tiling, joinery, paint, brassware and the snag-free details you notice every day.</p>
+              <div class="step__meta"><span class="chip">Snagging</span><span class="chip">Clean handover</span></div>
+            </div>
+          </article>
+
+          <article class="step" data-step>
+            <span class="step__marker" aria-hidden="true"></span>
+            <div class="step__kicker">
+              <span class="step__num">05</span>
+              <span class="eyebrow">Keys back</span>
+            </div>
+            <div>
+              <h3 class="step__title">Handover</h3>
+              <p class="step__desc">A full walkthrough, certificates and care instructions, plus a 12-month workmanship aftercare line. We leave the site as we found it — only better.</p>
+              <div class="step__meta"><span class="chip">Walkthrough</span><span class="chip">12-month aftercare</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ TESTIMONIALS ═══════════ -->
+    <section class="section testimonials theme-light" id="testimonials" aria-labelledby="testimonialsTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="fade">Client voices</p>
+            <h2 class="h-section" id="testimonialsTitle" data-reveal="lines" style="margin-top:20px">
+              What our clients say.
+            </h2>
+          </div>
+          <p class="lead" data-reveal="fade">Hear from our satisfied customers — and judge us by the rooms we leave behind.</p>
+        </header>
+
+        <div class="tst" id="testimonialsSlider" data-reveal="fade">
+          <span class="tst__quote-mark" aria-hidden="true">“</span>
+          <div>
+            <div class="tst__viewport" id="tstViewport" aria-live="polite">
+              <!-- Rendered from js/data.js → testimonials[] -->
+            </div>
+            <div class="tst__controls">
+              <div class="tst__dots" id="tstDots" role="tablist" aria-label="Choose testimonial"></div>
+              <div class="tst__arrows">
+                <button class="tst__arrow" id="tstPrev" type="button" aria-label="Previous testimonial">
+                  <svg aria-hidden="true"><use href="#i-chev-left"/></svg>
+                </button>
+                <button class="tst__arrow" id="tstNext" type="button" aria-label="Next testimonial">
+                  <svg aria-hidden="true"><use href="#i-chev-right"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="tst__note">
+          ★ Placeholder testimonials — replace with verified client reviews in <code>js/data.js</code> before launch.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════════ CTA BAND ═══════════ -->
+    <section class="cta-band" aria-labelledby="ctaTitle">
+      <div class="blueprint" aria-hidden="true"></div>
+      <div class="container cta-band__inner">
+        <p class="eyebrow" data-reveal="fade">Next step</p>
+        <h2 class="cta-band__title" id="ctaTitle" data-reveal="lines">
+          Let’s build something <em class="gold-text">remarkable</em>.
+        </h2>
+        <a href="#contact" class="btn btn--solid magnetic" data-magnetic="0.3" data-reveal="fade">
+          <span>Start Your Project</span>
+          <svg class="btn__icon btn__icon--arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+        </a>
+        <div class="cta-band__meta" data-reveal="fade">
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Free, no-obligation quote</span>
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Reply within 24–48 hours</span>
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Fully insured</span>
+        </div>
+      </div>
+
+      <!-- Infinite outlined marquee; duplicated row keeps the loop seamless -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__row">
+            <span class="marquee__item">Full Refurbishment <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Extensions <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item">Loft Conversions <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Fitted Bathrooms <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item">Fitted Kitchens <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Commercial <svg><use href="#i-plus"/></svg></span>
+          </div>
+          <div class="marquee__row">
+            <span class="marquee__item">Full Refurbishment <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Extensions <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item">Loft Conversions <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Fitted Bathrooms <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item">Fitted Kitchens <svg><use href="#i-plus"/></svg></span>
+            <span class="marquee__item marquee__item--solid">Commercial <svg><use href="#i-plus"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="fade">Contact</p>
+            <h2 class="h-section" id="contactTitle" data-reveal="lines" style="margin-top:20px">
+              Get in touch.
+            </h2>
+          </div>
+          <p class="lead" data-reveal="fade">Ready to start your project? Contact us today for a free consultation.</p>
+        </header>
+
+        <div class="contact__grid">
+          <!-- FORM -->
+          <div class="form-card" id="formCard">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <input class="field__control" type="text" id="name" name="name" placeholder=" "
+                         autocomplete="name" required aria-describedby="nameError">
+                  <label class="field__label" for="name">Name *</label>
+                  <span class="field__error" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <input class="field__control" type="email" id="email" name="email" placeholder=" "
+                         autocomplete="email" inputmode="email" required aria-describedby="emailError">
+                  <label class="field__label" for="email">Email *</label>
+                  <span class="field__error" id="emailError" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <input class="field__control" type="tel" id="phone" name="phone" placeholder=" "
+                         autocomplete="tel" inputmode="tel" aria-describedby="phoneError">
+                  <label class="field__label" for="phone">Phone</label>
+                  <span class="field__error" id="phoneError" role="alert"></span>
+                </div>
+
+                <div class="field field--select">
+                  <select class="field__control" id="project-type" name="projectType" required aria-describedby="typeError">
+                    <option value="" disabled selected></option>
+                    <option value="Full Refurbishment">Full Refurbishment</option>
+                    <option value="Extension">Extension</option>
+                    <option value="Loft Conversion">Loft Conversion</option>
+                    <option value="Fitted Bathroom / Kitchen">Fitted Bathroom / Kitchen</option>
+                    <option value="Commercial">Commercial</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <label class="field__label" for="project-type">Project Type</label>
+                  <span class="field__error" id="typeError" role="alert"></span>
+                </div>
+
+                <div class="field span-2">
+                  <textarea class="field__control" id="message" name="message" placeholder=" "
+                            required aria-describedby="messageError"></textarea>
+                  <label class="field__label" for="message">Tell us about your project *</label>
+                  <span class="field__error" id="messageError" role="alert"></span>
+                </div>
+              </div>
+
+              <!-- Honeypot (bots only) -->
+              <div class="sr-only" aria-hidden="true">
+                <label for="company-website">Company website</label>
+                <input type="text" id="company-website" name="company-website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <button type="submit" class="btn btn--solid btn--submit btn--block" id="submitBtn">
+                <span class="btn__spinner" aria-hidden="true"></span>
+                <span class="btn__label">Send Message</span>
+                <svg class="btn__icon btn__icon--arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </button>
+
+              <p class="form-note">
+                We’ll never share your details — reply within 24–48 hours. By sending this form you agree to our
+                <a href="#privacy">privacy policy</a>.
+              </p>
+            </form>
+
+            <!-- Success state -->
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" aria-hidden="true">
+              <div class="form-success__inner">
+                <svg class="check-ring" viewBox="0 0 92 92" aria-hidden="true">
+                  <circle cx="46" cy="46" r="42"></circle>
+                  <path d="M29 47.5 41 59.5 64 36"></path>
+                </svg>
+                <h3>Message sent — thank you.</h3>
+                <p>We’ve received your enquiry and will reply within 24–48 hours. For anything urgent, call us directly.</p>
+                <button type="button" class="btn btn--gold-outline" id="formReset">
+                  <span>Send another</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT CARDS -->
+          <div class="contact__aside" data-reveal="fade">
+            <a class="method" href="mailto:hello@ag-construction.co.uk">
+              <span class="method__icon" aria-hidden="true"><svg><use href="#i-mail"/></svg></span>
+              <span>
+                <span class="method__label">Email us</span>
+                <span class="method__value" style="display:block">hello@ag-construction.co.uk</span>
+              </span>
+              <span class="method__arrow" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+
+            <a class="method" href="tel:+442079460958">
+              <span class="method__icon" aria-hidden="true"><svg><use href="#i-phone"/></svg></span>
+              <span>
+                <span class="method__label">Call us</span>
+                <span class="method__value" style="display:block">+44 (0)20 7946 0958</span>
+              </span>
+              <span class="method__arrow" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+
+            <div class="method method--static">
+              <span class="method__icon" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
+              <span>
+                <span class="method__label">Visit us</span>
+                <span class="method__value" style="display:block">Unit 3, 118 Camden Works<br>London NW1 9DR</span>
+              </span>
+              <span class="method__arrow" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+
+            <div class="contact__actions">
+              <a class="action-tile action-tile--call" href="tel:+442079460958">
+                <svg aria-hidden="true"><use href="#i-phone"/></svg>Click to call
+              </a>
+              <a class="action-tile action-tile--wa" href="https://wa.me/442079460958?text=Hello%20AG%20Construction%2C%20I'd%20like%20a%20quote%20for%20a%20project."
+                 target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp
+              </a>
+            </div>
+
+            <div class="map">
+              <!-- Map is a live iframe: lazy, filtered dark until hover/focus -->
+              <iframe
+                src="https://www.google.com/maps?q=Camden%20Town%2C%20London%2C%20UK&z=13&output=embed"
+                title="AG Construction &amp; Refurbishment — London location map"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <span class="map__tag"><svg aria-hidden="true"><use href="#i-pin"/></svg>London &amp; the South East</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/ag-logo-200.png" alt="AG Construction &amp; Refurbishment Ltd" class="footer__logo" width="200" height="72" loading="lazy">
+          <p class="footer__blurb">
+            Professional, reliable, high-quality construction and refurbishment services across the UK.
+            Building excellence from foundation to finish.
+          </p>
+          <div class="footer__social">
+            <a class="social" href="https://instagram.com/ag__construction" target="_blank" rel="noopener noreferrer" aria-label="AG Construction on Instagram">
+              <svg aria-hidden="true"><use href="#i-instagram"/></svg>
+            </a>
+            <a class="social" href="https://facebook.com/AdrianGoracy" target="_blank" rel="noopener noreferrer" aria-label="AG Construction on Facebook">
+              <svg aria-hidden="true"><use href="#i-facebook"/></svg>
+            </a>
+            <a class="social" href="https://wa.me/442079460958" target="_blank" rel="noopener noreferrer" aria-label="Message AG Construction on WhatsApp">
+              <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Quick links">
+          <h2>Quick Links</h2>
+          <div class="footer__links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#process">Process</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+
+        <div class="footer__col">
+          <h2>Our Services</h2>
+          <div class="footer__links">
+            <a href="#services">Full Refurbishment</a>
+            <a href="#services">Extensions</a>
+            <a href="#services">Loft Conversions</a>
+            <a href="#services">Fitted Bathrooms &amp; Kitchens</a>
+            <a href="#contact">Commercial Projects</a>
+          </div>
+        </div>
+
+        <div class="footer__col footer__news">
+          <h2>Newsletter</h2>
+          <p class="news-note">Project notes, material finds and the occasional before/after. No noise, unsubscribe anytime.</p>
+          <form class="news-form" id="newsForm">
+            <label class="sr-only" for="newsEmail">Email address</label>
+            <input type="email" id="newsEmail" name="email" placeholder="you@email.com" autocomplete="email" required>
+            <button type="submit" aria-label="Subscribe to the newsletter">
+              <svg aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </button>
+          </form>
+          <p class="news-status" id="newsStatus" role="status" aria-live="polite"></p>
+          <div class="footer__links">
+            <a href="tel:+442079460958">+44 (0)20 7946 0958</a>
+            <a href="mailto:hello@ag-construction.co.uk">hello@ag-construction.co.uk</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__wordmark" aria-hidden="true"><span>AG</span></div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year">2026</span> AG Construction &amp; Refurbishment Ltd — All Rights Reserved.</p>
+        <nav class="footer__legal" aria-label="Legal">
+          <a href="#privacy" id="privacy">Privacy Policy</a>
+          <span aria-hidden="true">|</span>
+          <a href="#terms">Terms of Service</a>
+          <span aria-hidden="true">|</span>
+          <a href="#cookies">Cookie Policy</a>
+        </nav>
+        <button type="button" class="back-top" id="backTop" aria-label="Back to top">
+          <span class="back-top__ring">
+            <svg class="back-top__progress" viewBox="0 0 46 46" aria-hidden="true">
+              <circle cx="23" cy="23" r="21" id="backTopRing"></circle>
+            </svg>
+            <svg aria-hidden="true"><use href="#i-arrow-up"/></svg>
+          </span>
+          Back to top
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ FLOATING ACTIONS ═══════════ -->
+  <div class="float-actions">
+    <a class="float-wa" href="https://wa.me/442079460958?text=Hello%20AG%20Construction%2C%20I'd%20like%20a%20quote%20for%20a%20project."
+       target="_blank" rel="noopener noreferrer" aria-label="Chat with AG Construction on WhatsApp">
+      <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    </a>
+    <a class="float-quote" href="#contact" aria-label="Get a free quote">
+      <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+      <span class="float-quote__label">Free Quote</span>
+    </a>
+  </div>
+
+  <!-- ═══════════ LIGHTBOX ═══════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image viewer" aria-hidden="true">
+    <div class="lightbox__bar">
+      <span class="lightbox__count" id="lbCount">01 / 06</span>
+      <span class="lightbox__title" id="lbTitle"></span>
+      <button class="icon-btn" id="lbClose" type="button" aria-label="Close viewer">
+        <svg aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="lightbox__stage">
+      <button class="icon-btn lightbox__nav" id="lbPrev" type="button" aria-label="Previous project">
+        <svg aria-hidden="true"><use href="#i-chev-left"/></svg>
+      </button>
+      <div class="lightbox__imgwrap" id="lbWrap">
+        <img id="lbImg" src="" alt="" width="1400" height="1050" decoding="async">
+      </div>
+      <button class="icon-btn lightbox__nav" id="lbNext" type="button" aria-label="Next project">
+        <svg aria-hidden="true"><use href="#i-chev-right"/></svg>
+      </button>
+    </div>
+    <div class="lightbox__foot">
+      <span id="lbDesc"></span>
+      <span class="lightbox__hint">
+        <kbd>←</kbd><kbd>→</kbd> navigate <kbd>Esc</kbd> close
+      </span>
+    </div>
+  </div>
+
+  <!-- Presentation-only clone target used for the card→lightbox morph -->
+  <div id="morphLayer" aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:275;overflow:hidden"></div>
+
+  <p class="no-js-warning">This site is best experienced with JavaScript enabled. You can still call
+    <a href="tel:+442079460958" style="text-decoration:underline">+44 (0)20 7946 0958</a> or email
+    <a href="mailto:hello@ag-construction.co.uk" style="text-decoration:underline">hello@ag-construction.co.uk</a>.
+  </p>
+
+  <!-- Vendored, versioned libraries (no third-party CDN dependency) -->
+  <script src="vendor/gsap/gsap.min.js" defer></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/gsap/Flip.min.js" defer></script>
+  <script src="vendor/lenis/lenis.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
